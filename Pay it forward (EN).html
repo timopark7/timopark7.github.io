@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pay it Forward — Introduction</title>
+    <meta name="description" content="An introduction to the Pay it Forward movement and simple ways to pass kindness on." />
+    <style>
+      :root {
+        --bg: #0f172a;
+        --panel: #111827;
+        --text: #e5e7eb;
+        --muted: #9ca3af;
+        --accent: #38bdf8;
+        --accent-2: #22c55e;
+        --card: #0b1220;
+        --border: #1f2937;
+      }
+
+      html, body {
+        height: 100%;
+      }
+
+      body {
+        margin: 0;
+        font-family: ui-sans-serif, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji", "Segoe UI Emoji";
+        background: radial-gradient(1200px 800px at 20% -10%, #0b1220 0%, var(--bg) 60%),
+                    radial-gradient(900px 600px at 120% -20%, #0f766e22 0%, transparent 60%),
+                    radial-gradient(700px 500px at -20% 120%, #1d4ed822 0%, transparent 60%),
+                    var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+      }
+
+      .container {
+        max-width: 960px;
+        margin: 0 auto;
+        padding: 24px;
+      }
+
+      header {
+        text-align: center;
+        padding: 48px 0 24px;
+      }
+
+      .lang {
+        margin-bottom: 14px;
+        font-size: 13px;
+        color: var(--muted);
+      }
+
+      .lang a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+
+      h1 {
+        margin: 0 0 12px;
+        font-size: clamp(28px, 4vw, 44px);
+        letter-spacing: -0.02em;
+      }
+
+      .subtitle {
+        color: var(--muted);
+        font-size: clamp(14px, 2vw, 18px);
+        margin: 0 auto;
+        max-width: 48ch;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 16px;
+        margin-top: 28px;
+      }
+
+      @media (min-width: 900px) {
+        .grid {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+
+      .card {
+        background: linear-gradient(180deg, var(--panel), var(--card));
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 22px;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.35);
+      }
+
+      h2 {
+        margin-top: 0;
+        font-size: 22px;
+        letter-spacing: -0.01em;
+      }
+
+      p {
+        margin: 10px 0 0;
+        color: #d1d5db;
+      }
+
+      ul, ol {
+        margin: 12px 0 0;
+        padding-left: 20px;
+        color: #d1d5db;
+      }
+
+      li + li { margin-top: 8px; }
+
+      .pill {
+        display: inline-block;
+        padding: 8px 12px;
+        border-radius: 999px;
+        background: #0b1220;
+        border: 1px solid var(--border);
+        color: var(--muted);
+        font-size: 12px;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+      }
+
+      .cta {
+        margin-top: 18px;
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      .btn {
+        appearance: none;
+        border: 1px solid color-mix(in srgb, var(--accent) 40%, #0ea5e9);
+        background: linear-gradient(180deg, color-mix(in srgb, var(--accent) 18%, #1e293b), #0b1220);
+        color: white;
+        padding: 10px 16px;
+        border-radius: 10px;
+        cursor: pointer;
+        font-weight: 600;
+        text-decoration: none;
+      }
+
+      .btn.secondary {
+        border-color: color-mix(in srgb, var(--accent-2) 40%, #16a34a);
+        background: linear-gradient(180deg, color-mix(in srgb, var(--accent-2) 18%, #1e293b), #0b1220);
+      }
+
+      .note {
+        font-size: 13px;
+        color: var(--muted);
+      }
+
+      footer {
+        margin: 40px auto 24px;
+        text-align: center;
+        color: var(--muted);
+        font-size: 13px;
+      }
+
+      .hero {
+        margin-top: 26px;
+        padding: 18px;
+        border-radius: 14px;
+        border: 1px dashed #1f2a44;
+        background: linear-gradient(180deg, rgba(56,189,248,0.06), transparent);
+      }
+
+      .hero strong { color: var(--accent); }
+
+      .quote {
+        margin: 12px 0 0;
+        padding-left: 16px;
+        border-left: 3px solid #1f2a44;
+        color: #cbd5e1;
+        font-style: italic;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <div class="lang">Language: <a href="./Pay it forward.html">한국어</a> · English</div>
+        <div class="pill">Pay it Forward</div>
+        <h1>Small acts, big ripple</h1>
+        <p class="subtitle">Pass on the kindness you’ve received — this is the simple idea behind Pay it Forward.</p>
+        <div class="hero">
+          <p>
+            Take the <strong>small kindness</strong> you received today and pass it to someone else. Positive ripples travel farther and last longer than we expect.
+          </p>
+          <p class="quote">“Don’t pay it back; pay it forward.”</p>
+        </div>
+      </header>
+
+      <main class="grid" aria-label="Content">
+        <section class="card" aria-labelledby="what-title">
+          <h2 id="what-title">What is Pay it Forward?</h2>
+          <p>
+            Instead of returning a favor to the giver, you <strong>pass it on</strong> to others. Individual actions chain together and create a virtuous cycle that benefits the community at large.
+          </p>
+        </section>
+
+        <section class="card" aria-labelledby="why-title">
+          <h2 id="why-title">Why does it matter?</h2>
+          <ul>
+            <li><strong>Connection</strong>: Trust grows as the chain of help continues.</li>
+            <li><strong>Amplification</strong>: One act becomes many, multiplying social value.</li>
+            <li><strong>Restoration</strong>: Everyday kindness restores a culture of mutual respect.</li>
+          </ul>
+        </section>
+
+        <section class="card" aria-labelledby="how-title">
+          <h2 id="how-title">How to start</h2>
+          <ol>
+            <li><strong>Start small</strong>: Hold a door, offer a seat, give simple directions</li>
+            <li><strong>Stay anonymous</strong>: No strings attached, no spotlight</li>
+            <li><strong>Be concrete</strong>: One today, one this week</li>
+            <li><strong>Share your story</strong>: Stories inspire more people to join</li>
+          </ol>
+          <div class="cta" role="group" aria-label="Actions">
+            <a class="btn" href="#examples">See examples</a>
+            <a class="btn secondary" href="#pledge">Start today</a>
+          </div>
+        </section>
+
+        <section id="examples" class="card" aria-labelledby="ex-title">
+          <h2 id="ex-title">Everyday examples</h2>
+          <ul>
+            <li>Pay for the coffee of the person behind you</li>
+            <li>Help a traveler with directions and local tips</li>
+            <li>Volunteer to onboard a new teammate at work</li>
+            <li>Answer questions kindly in an online community</li>
+            <li>Leave shared spaces cleaner than you found them</li>
+          </ul>
+        </section>
+
+        <section class="card" aria-labelledby="faq-title">
+          <h2 id="faq-title">FAQ</h2>
+          <p><strong>Do I need to spend money?</strong><br />No. Words, consideration, and sharing information are often most meaningful.</p>
+          <p><strong>Should I keep records?</strong><br />Not required, but sharing experiences helps spread participation.</p>
+          <p><strong>Where do I begin?</strong><br />Remove one small inconvenience for someone around you today.</p>
+        </section>
+
+        <section id="pledge" class="card" aria-labelledby="pledge-title">
+          <h2 id="pledge-title">Make a pledge</h2>
+          <p>
+            I will pass on the kindness I receive. I will not expect anything in return, I will act with empathy, and I will make kindness a habit.
+          </p>
+          <p class="note">Writing down small actions helps you notice your own change.</p>
+        </section>
+      </main>
+
+      <footer>
+        Created by: You · How to join: One kind act today, pass it on tomorrow
+      </footer>
+    </div>
+  </body>
+  </html>
+
+
